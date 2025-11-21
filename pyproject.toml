@@ -1,5 +1,5 @@
 [project]
-name = "sequential-thinking"
+name = "iflow-mcp_sequential-thinking"
 version = "0.3.0"
 description = "A Sequential Thinking MCP Server for advanced problem solving"
 readme = "README.md"
